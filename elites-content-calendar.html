@@ -100,16 +100,16 @@ body{font-family:'Segoe UI',Tahoma,sans-serif;background:linear-gradient(135deg,
 <div class="day-header">SHA</div>
 <div class="day-header">YA</div>
 
-<div class="day" onclick="openModal(1)"><div class="num">1</div><span class="type type-edu">📚 Ta'lim</span><div class="title">5 ta eng ko'p ishlatiladigan ingliz so'zi</div></div>
+<div class="day" onclick="openModal(1)"><div class="num">1</div><span class="type type-social">🎭 Ijtimoiy</span><div class="title">"Hamma Biladi, Lekin Bizda Bor"</div></div>
 <div class="day" onclick="openModal(2)"><div class="num">2</div><span class="type type-motivation">🔥 Motivatsiya</span><div class="title">Ingliz tilisiz kelajak yo'q - haqiqat</div></div>
 <div class="day" onclick="openModal(3)"><div class="num">3</div><span class="type type-social">🎭 Ijtimoiy</span><div class="title">O'zbek vs Ingliz - qiziq farqlar</div></div>
-<div class="day" onclick="openModal(4)"><div class="num">4</div><span class="type type-edu">📚 Ta'lim</span><div class="title">IELTS Speaking: 3 ta sir</div></div>
+<div class="day" onclick="openModal(4)"><div class="num">4</div><span class="type type-social">🎭 Ijtimoiy</span><div class="title">"The Journey Begins" - Kitoblar tog'i</div></div>
 <div class="day" onclick="openModal(5)"><div class="num">5</div><span class="type type-trust">🤝 Ishonch</span><div class="title">O'quvchi natijasi: 0 dan 6.5 gacha</div></div>
 <div class="day" onclick="openModal(6)"><div class="num">6</div><span class="type type-rest">😴 Dam</span><div class="title">Story: Hafta savollari</div></div>
 <div class="day" onclick="openModal(7)"><div class="num">7</div><span class="type type-rest">😴 Dam</span><div class="title">Story: Eng yaxshi komment</div></div>
 
-<div class="day" onclick="openModal(8)"><div class="num">8</div><span class="type type-edu">📚 Ta'lim</span><div class="title">3 xato - hamma qiladi!</div></div>
-<div class="day" onclick="openModal(9)"><div class="num">9</div><span class="type type-sales">💰 Sotuv</span><div class="title">Yozgi intensiv kurs - chegirma!</div></div>
+<div class="day" onclick="openModal(8)"><div class="num">8</div><span class="type type-social">🎭 Ijtimoiy</span><div class="title">"Termiz Test" - ko'cha so'rovi</div></div>
+<div class="day" onclick="openModal(9)"><div class="num">9</div><span class="type type-social">🎭 Ijtimoiy</span><div class="title">"Before vs While Speaking"</div></div>
 <div class="day" onclick="openModal(10)"><div class="num">10</div><span class="type type-edu">📚 Ta'lim</span><div class="title">Pronunciation: 5 qiyin so'z</div></div>
 <div class="day" onclick="openModal(11)"><div class="num">11</div><span class="type type-motivation">🔥 Motivatsiya</span><div class="title">Teacher story: qanday boshlagan?</div></div>
 <div class="day" onclick="openModal(12)"><div class="num">12</div><span class="type type-trust">🤝 Ishonch</span><div class="title">Dars jarayoni - behind the scenes</div></div>
@@ -153,23 +153,22 @@ body{font-family:'Segoe UI',Tahoma,sans-serif;background:linear-gradient(135deg,
 <script>
 const scripts = {
 1: {
-title: "5 ta eng ko'p ishlatiladigan ingliz so'zi",
+title: "\"Hamma Biladi, Lekin Bizda Bor\"",
 date: "1 Iyun, Dushanba",
-type: "Ta'lim",
+type: "Ijtimoiy/Skit",
 body: `
 <div class="section">
-<h4>🎬 Video Script (45-60 sekund)</h4>
-<div class="hook-box"><strong>HOOK (0-3 sek):</strong> "5 ta so'zni bilsang, ingliz tilining 30% ini tushunaversansan. Qaysi 5 ta? Ko'ramiz..."</div>
-<p><strong>ASOSIY QISM (3-50 sek):</strong></p>
+<h4>🎬 Video Script (30-45 sekund)</h4>
+<div class="hook-box"><strong>HOOK (0-3 sek):</strong> "Termizda IELTS 9 bormi? Bozorga chiqib so'rab ko'ramiz 😄"</div>
+<p><strong>ASOSIY QISM (3-40 sek):</strong></p>
 <ul>
-<li><strong>1. GET</strong> - "I get it" (tushunyapman), "Get out" (chiq), "Get up" (tur)</li>
-<li><strong>2. MAKE</strong> - "Make money" (pul topmoq), "Make a decision" (qaror qabul qilmoq)</li>
-<li><strong>3. TAKE</strong> - "Take a break" (dam olmoq), "Take time" (vaqt olmoq)</li>
-<li><strong>4. COME</strong> - "Come on" (qani), "Come back" (qaytmoq)</li>
-<li><strong>5. GO</strong> - "Go ahead" (davom et), "Let it go" (qo'y)</li>
+<li><strong>Sahna 1 (Bozor):</strong> — "Aka, sizda IELTS 9 bormi?" Savdogar: (kulib) "Bizda yo'q, lekin qayerdaligini bilaman!"</li>
+<li><strong>Sahna 2 (Avtoservis):</strong> — "Usta, xorijlik ustoz bormi?" Usta: (qo'lini artib) "Bizda yo'q, lekin qayerda borligini bilaman!"</li>
+<li><strong>Sahna 3 (Nonvoyxona):</strong> — "Oka, eng kuchli ingliz tili ustoz qayerda?" Nonvoy: "U yerda! IELTS 9 ham bor, xorijlik ustoz ham dars o'tadi!"</li>
+<li><strong>Sahna 4 (Markaz):</strong> [Epik musiqa + markaz binosi] "Barchasi bir joyda!"</li>
 </ul>
-<div class="cta-box"><strong>CTA (50-60 sek):</strong> "Bu 5 ta so'zni eslab qol va DM yoz - men senga yana 20 ta shunday so'z yuboraman! Bio'dagi linkdan bepul darsga yozil 👇"</div>
-<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Ekranda har bir so'zni katta qilib yozing. Trending audio past qo'ying, voiceover ustida. Subtitle majburiy. Oxirida "Save qil!" degan text.</div>
+<div class="cta-box"><strong>CTA (40-45 sek):</strong> "Bizda hammasi bor! Yozgi barcha kurslar uchun qabul OCHIQ. Hoziroq tugmani bosib ma'lumot oling 👇"</div>
+<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Har bir personaj rangli bo'lsin (savdogar bodroq, usta moyli qo'l, nonvoy non yopayotgan). Pattern interrupt = kuldiradi. Oxirgi reveal'da musiqa o'zgaradi. Comment bait: "Siz qayerdan o'rganasiz?"</div>
 </div>`
 },
 2: {
@@ -210,21 +209,22 @@ body: `
 </div>`
 },
 4: {
-title: "IELTS Speaking: 3 ta sir",
+title: "\"The Journey Begins\" - Kitoblar tog'i",
 date: "4 Iyun, Payshanba",
-type: "Ta'lim",
+type: "Ijtimoiy/Hazil",
 body: `
 <div class="section">
-<h4>🎬 Video Script (45-60 sekund)</h4>
-<div class="hook-box"><strong>HOOK (0-3 sek):</strong> "IELTS Speaking'da 7.0 olish uchun 3 ta narsa kifoya. Hech kim bu haqda gapirmaydi..."</div>
-<p><strong>ASOSIY QISM (3-50 sek):</strong></p>
+<h4>🎬 Video Script (12-15 sekund)</h4>
+<div class="hook-box"><strong>HOOK (0-2 sek):</strong> [Ekranda] ADVANCED — qo'lida atigi 1 ta kitob bilan ishonchli yuribdi 😎</div>
+<p><strong>ASOSIY QISM (2-12 sek):</strong></p>
 <ul>
-<li><strong>Sir #1: FILLERS</strong> - "Well, Actually, To be honest, I'd say that..." - bu vaqt beradi va natural ko'rinadi</li>
-<li><strong>Sir #2: EXTEND</strong> - Har bir javobni 3 qadam: Answer → Reason → Example</li>
-<li><strong>Sir #3: PARAPHRASE</strong> - Savolni boshqa so'zlar bilan takrorla: "Do you like reading?" → "Am I into books? Absolutely!"</li>
+<li><strong>1-kadr:</strong> ADVANCED — 1 ta kitob. Birdan to'xtab, nimanidir ko'rib qoladi.</li>
+<li><strong>2-kadr:</strong> Advanced burilib qaraydi → PRE-INTERMEDIATE — qo'lida 10-15 ta kitob va daftar bilan qiynalmoqda.</li>
+<li><strong>3-kadr:</strong> Pre-Intermediate ham burilib qaraydi. Uzoqda nimadir harakatlanmoqda... [DRAMATIK ZOOM]</li>
+<li><strong>4-kadr:</strong> BEGINNER — kitoblar TOG'I bilan kirib keladi, yuzi zo'rg'a ko'rinadi. Advanced va Pre-Intermediate shok holatda qotib qoladi.</li>
 </ul>
-<div class="cta-box"><strong>CTA (50-60 sek):</strong> "Bu 3 ta sirni mashq qilmoqchimisiz? DM yozing 'SPEAKING' - biz 10 ta practice question yuboramiz! IELTS tayyorlanish kursi haqida - bio link 👇"</div>
-<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Teacher yuzma-yuz gapiradi. Har bir sirda ekranda raqam va text chiqadi. Professional, ishonchli ohang.</div>
+<div class="cta-box"><strong>YAKUNIY YOZUV:</strong> "POV: You just started learning English." → "Bizda har bir darajaga to'g'ri yo'l bor. Yozgi qabul ochiq!"</div>
+<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Variant 2 (4 kadr) eng kulgilisi. Musiqa: 1-2 kadr tinch, 3-kadr "dun dun duuun!" zoom. Beginner kirgan kadrda kitob aravacha yoki minorasi absurd bo'lsin. Relatable = share + save.</div>
 </div>`
 },
 5: {
@@ -282,41 +282,41 @@ body: `
 </div>`
 },
 8: {
-title: "3 xato - hamma qiladi!",
+title: "\"Termiz Test\" - ko'cha so'rovi",
 date: "8 Iyun, Dushanba",
-type: "Ta'lim",
+type: "Ijtimoiy/Ishonch",
 body: `
 <div class="section">
-<h4>🎬 Video Script (40-50 sekund)</h4>
-<div class="hook-box"><strong>HOOK (0-3 sek):</strong> "Bu 3 ta xatoni 99% o'zbeklar qiladi. Senchi? Tekshiramiz..."</div>
-<p><strong>ASOSIY QISM (3-40 sek):</strong></p>
+<h4>🎬 Video Script (20-25 sekund)</h4>
+<div class="hook-box"><strong>HOOK (0-3 sek):</strong> Marokashlik ustoz kameraga qarab: "Bugun Termiz aholisidan bir savol so'raymiz." [Ekranda] "Termizda IELTS 9 olgan ustoz bormi?"</div>
+<p><strong>ASOSIY QISM (3-18 sek):</strong></p>
 <ul>
-<li><strong>Xato #1:</strong> "I am agree" ❌ → "I agree" ✅ (Agree - bu verb, 'am' kerak emas!)</li>
-<li><strong>Xato #2:</strong> "I have 20 years" ❌ → "I am 20 years old" ✅ (Yosh = BE, ega bo'lish emas!)</li>
-<li><strong>Xato #3:</strong> "He don't like" ❌ → "He doesn't like" ✅ (3-shaxs = does!)</li>
+<li><strong>Ko'chadagi 1-odam:</strong> "Bilmayman."</li>
+<li><strong>2-odam:</strong> "Balki bordir."</li>
+<li><strong>3-odam:</strong> "Ha, bor. Men eshitganman."</li>
+<li><strong>Ustoz:</strong> "Qayerda?" — Odam: "(O'quv markaz nomi)da!"</li>
+<li><strong>Markaz ichki ko'rinishi + dars jarayoni.</strong> Ovoz: "Ha, Termizda IELTS 9 olgan ustozlar ham, xorijlik ustozlar ham bir joyda!"</li>
 </ul>
-<div class="cta-box"><strong>CTA (40-50 sek):</strong> "Agar 1 tasini ham qilayotgan bo'lsang - tezda to'g'rilash kerak! Save qil va do'stingni tag qil! Batafsil - bio link"</div>
-<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Ekranda ❌ va ✅ belgisi bilan. Qizil/Yashil rang. Tez tempo. Sound effect har bir xatoda. "Part 2 kerakmi?" oxirida.</div>
+<div class="cta-box"><strong>YAKUN (18-25 sek):</strong> "Yozgi qabul ochiq!" — "IELTS • General English • CEFR" — "Hoziroq ro'yxatdan o'ting!"</div>
+<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Marokashlik ustoz = hook (xorijiy yuz darhol diqqat tortadi). Street interview formati real ko'rinadi. "Termiz" deyilishi mahalliy auditoriyani shaxsiy qiladi. Proof sifatida IELTS sertifikat va xorijlik ustoz darsini ko'rsating.</div>
 </div>`
 },
 9: {
-title: "Yozgi intensiv kurs - chegirma!",
+title: "\"Before vs While Speaking\"",
 date: "9 Iyun, Seshanba",
-type: "Sotuv",
+type: "Ijtimoiy/Hazil",
 body: `
 <div class="section">
-<h4>🎬 Video Script (30-45 sekund)</h4>
-<div class="hook-box"><strong>HOOK (0-3 sek):</strong> "Yoz - bu ingliz tilini o'rganish uchun IDEAL vaqt. Va biz bugun maxsus taklif qilyapmiz..."</div>
-<p><strong>ASOSIY QISM (3-35 sek):</strong></p>
+<h4>🎬 Video Script (10-15 sekund)</h4>
+<div class="hook-box"><strong>HOOK (0-3 sek):</strong> Ustoz speaking olyapti. O'quvchilar: "My name is Ali. I am 17..." 👍 "I like playing football..." 👍</div>
+<p><strong>ASOSIY QISM (3-12 sek):</strong></p>
 <ul>
-<li>"Yozgi intensiv kurs: 2 oy = 6 oylik natija"</li>
-<li>"Har kuni 2 soat, kichik guruhlar (max 8 kishi)"</li>
-<li>"Native speaker bilan haftada 2 marta practice"</li>
-<li>"BUGUNDAN 5 kun ichida ro'yxatdan o'tsangiz - 20% chegirma!"</li>
-<li>"Faqat 15 ta o'rin qoldi!"</li>
+<li><strong>2-kadr (ichki ishonch):</strong> Bosh qahramon o'ylaydi: 😎 "Hozir bularni hayratda qoldiraman." → "Advanced vocabulary... Perfect pronunciation... No grammar mistakes..." (o'ziga ishonib bosh irg'aydi)</li>
+<li><strong>3-kadr:</strong> Ustoz: "Next." [Kamera unga ZOOM qiladi, hamma qarab turadi, sukut] 😳</li>
+<li><strong>4-kadr:</strong> "My... myself... me... name... is..." "I am... from... yes..." "Thank you..." (jimgina o'tirib oladi) 😂</li>
 </ul>
-<div class="cta-box"><strong>CTA (35-45 sek):</strong> "Hoziroq DM yozing 'SUMMER' yoki bio'dagi linkdan ro'yxatdan o'ting! O'rinlar cheklangan ⏰"</div>
-<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Urgency yarating! Timer/countdown ekranda. Kurs muhiti, baxtli o'quvchilar video. Energik muzika. FOMO (Fear of Missing Out) ishlatish.</div>
+<div class="cta-box"><strong>YAKUNIY YOZUV:</strong> "Practice in your head: Band 9 / Reality: Band 0.5" yoki "Before speaking 😎 / While speaking 🤡" → "Shuning uchun practice kerak. Bizda har kuni!"</div>
+<div class="tip-box"><strong>📌 Texnik maslahat:</strong> Mimika dialogdan muhimroq! Ichki ishonch vs navbat kelgandagi shok = kulgi. 3-kadrda musiqa to'xtaydi (dead silence + zoom sound). Seriya qilsa bo'ladi: Writing, Listening, Reading.</div>
 </div>`
 },
 10: {
@@ -766,17 +766,6 @@ document.addEventListener('keydown', function(e) {
 <li>Share rate: 2-3% (hazilkash kontentda 5%+)</li>
 <li>Story engagement: 10-15% (poll/quiz interaction)</li>
 <li>Conversion: oyiga 15-25 yangi o'quvchi</li>
-</ul>
-</div>
-
-<div class="strategy">
-<h2>🏆 Top O'quv Markazlardan O'rganilgan Strategiyalar</h2>
-<ul>
-<li><strong>EIT LC (Samarqand):</strong> Consistent posting + IELTS tips = trust building. Ular har kuni 1 ta foydali tip beradi</li>
-<li><strong>Innovative Centre:</strong> Before/After transformations - o'quvchi natijalarini ko'rsatish eng kuchli social proof</li>
-<li><strong>GEC (Genius English):</strong> Reels + Carousel kombinatsiyasi. Carousel = save, Reels = reach</li>
-<li><strong>BBC Learning English:</strong> Micro-learning format - 1 post = 1 bilim. Oddiy, tushunarli, save-worthy</li>
-<li><strong>YES Education Center:</strong> Community building - o'quvchilar o'zlari content yaratadi (UGC)</li>
 </ul>
 </div>
 
